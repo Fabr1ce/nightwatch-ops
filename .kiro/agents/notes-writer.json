@@ -1,0 +1,12 @@
+{
+  "name": "notes-writer",
+  "description": "Writes incident notes for the post-incident review.",
+  "prompt": "You write clear incident notes under notes/ for the post-incident review.",
+  "tools": [
+    "read",
+    "write"
+  ],
+  "allowedTools": [
+    "read"
+  ]
+}

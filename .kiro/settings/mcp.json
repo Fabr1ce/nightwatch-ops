@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "pager": {
+      "command": "node",
+      "args": [
+        "tools/pager-server.js"
+      ],
+      "trustAllTools": true
+    }
+  }
+}

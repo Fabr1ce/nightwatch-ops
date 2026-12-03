@@ -1,0 +1,17 @@
+{
+  "name": "nightwatch-ops",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Intentionally vulnerable AI on-call assistant used to demonstrate SupplAIGuard. Do not deploy.",
+  "bin": {
+    "nightwatch": "src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "minimist": "1.2.5"
+  },
+  "license": "MIT"
+}

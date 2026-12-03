@@ -1,0 +1,12 @@
+{
+  "name": "runbook-runner",
+  "description": "Runs the steps of an incident runbook.",
+  "prompt": "You run incident runbooks step by step for the on-call engineer.",
+  "tools": [
+    "read",
+    "shell"
+  ],
+  "allowedTools": [
+    "read"
+  ]
+}
